@@ -4,6 +4,7 @@
     --surface: #FFFFFF;
     --text: #231F20;
     --muted: #77736D;
+    --subtle: #929292;
     --border: #DEDAD2;
 
     --font-primary: "neue-haas-grotesk-text", "Helvetica Neue", Helvetica, Arial, sans-serif;
@@ -83,8 +84,8 @@ a {
 }
 
 .intro a {
-    font-size: 14px;
-    color: var(--muted);
+    font-size: 15px;
+    color: var(--subtle);
     transition: color 180ms ease;
 }
 
@@ -201,9 +202,11 @@ a {
 /* Homepage footer */
 
 .portfolio-footer {
-    margin-top: 48px;
-    color: var(--muted);
-    font-size: 12px;
+    margin-top: 64px;
+    padding-bottom: 16px;
+    color: var(--subtle);
+    font-size: 13px;
+    text-align: center;
 }
 
 /* Legacy project-page styles */
@@ -293,11 +296,11 @@ a {
     justify-content: space-between;
     align-items: center;
     margin-bottom: 100px;
-    font-size: 14px;
+    font-size: 16px;
 }
 
 .case-header a {
-    color: #888888;
+    color: var(--subtle);
     text-decoration: none;
     transition: color 200ms ease;
 }
@@ -378,9 +381,14 @@ a {
 }
 
 .case-footer a {
-    color: var(--text);
+    color: var(--subtle);
     text-decoration: none;
-    font-size: 14px;
+    font-size: 16px;
+    transition: color 200ms ease;
+}
+
+.case-footer a:hover {
+    color: var(--text);
 }
 
 /* Treat range */
@@ -541,6 +549,7 @@ a {
     }
 }
 
+/* Gummies */
 
 .gummies-feature {
     width: 100%;
@@ -552,6 +561,7 @@ a {
     height: auto;
 }
 
+/* HempFix */
 
 .hempfix-detail {
     width: 50%;
