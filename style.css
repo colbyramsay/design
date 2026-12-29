@@ -297,8 +297,13 @@ a {
 }
 
 .case-header a {
-    color: var(--text);
+    color: #888888;
     text-decoration: none;
+    transition: color 200ms ease;
+}
+
+.case-header a:hover {
+    color: var(--text);
 }
 
 .case-intro {
@@ -534,4 +539,15 @@ a {
         animation-duration: 0.01ms !important;
         transition-duration: 0.01ms !important;
     }
+}
+
+
+.gummies-feature {
+    width: 100%;
+}
+
+.gummies-feature img {
+    display: block;
+    width: 100%;
+    height: auto;
 }
