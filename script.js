@@ -1,12 +1,7 @@
-const sun = document.getElementById("sun");
-const son = document.getElementById("son");
-const halo = document.getElementById("halo");
+const portrait = document.getElementById("son");
 
-const grow = () => {
-    sun.classList.toggle("grow-big");
-    son.classList.toggle("grow-med");
-    halo.classList.toggle("grow-margin");
+if (portrait) {
+    portrait.addEventListener("click", () => {
+        portrait.classList.toggle("is-expanded");
+    });
 }
-
-sun.addEventListener("click", grow);
-son.addEventListener("click", grow);
